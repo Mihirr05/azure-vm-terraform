@@ -1,0 +1,33 @@
+# -------------------------------
+# General
+# -------------------------------
+resource_group_name = "rg-terraform-demo"
+location            = "eastus"
+
+# -------------------------------
+# Networking
+# -------------------------------
+vnet_name               = "vnet-demo"
+vnet_address_space      = ["10.0.0.0/16"]
+
+subnet_name             = "subnet-app"
+subnet_address_prefixes = ["10.0.1.0/24"]
+
+# -------------------------------
+# Virtual Machines
+# -------------------------------
+vm_name_prefix = "winvm"
+vm_count       = 2
+vm_size        = "Standard_D2s_v3"
+
+admin_username = "azureadmin"
+admin_password = "ChangeMe@123"   # Example only – never use real passwords
+
+# -------------------------------
+# Tags
+# -------------------------------
+common_tags = {
+  Environment = "dev"
+  Project     = "azure-vm-terraform"
+  Owner       = "cloud-team"
+}
